@@ -1,0 +1,14 @@
+
+node_modules/
+
+.next/
+dist/
+.env
+.env.local
+
+__pycache__/
+*.pyc
+*.tsbuildinfo
+tempCodeRunnerFile.*
+function.exe
+*.db
